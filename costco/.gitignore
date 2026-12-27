@@ -1,0 +1,8 @@
+*.json
+*.csv
+*.jpg
+*.jpeg
+*.png
+*.heic
+*.pdf
+__pycache__/
